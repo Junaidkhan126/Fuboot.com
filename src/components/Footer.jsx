@@ -238,7 +238,7 @@ const Footer = () => {
                   flexWrap={"wrap"}
                 >
                   <IconButton
-                    href="https://www.tiktok.com/fuboot"
+                    href=""
                     target="_blank"
                   >
                     <Avatar
@@ -250,7 +250,7 @@ const Footer = () => {
                     </Avatar>
                   </IconButton>
                   <IconButton
-                    href="https://www.instagram.com/fuboot"
+                    href=""
                     target="_blank"
                   >
                     <Avatar
@@ -261,7 +261,7 @@ const Footer = () => {
                       />
                     </Avatar>
                   </IconButton>
-                  <IconButton href={`https://wa.me/123456789`} target="_blank">
+                  <IconButton href={``} target="_blank">
                     <Avatar
                       sx={{ bgcolor: "#0e4871", width: "40px", height: "40px" }}
                     >
@@ -298,7 +298,7 @@ const Footer = () => {
             textTransform: "capitalize",
           }}
         >
-          © 2023 All right reserved by Fuboot
+          © 2026 All right reserved by Fuboot Junaid
         </Typography>
       </Box>
     </>

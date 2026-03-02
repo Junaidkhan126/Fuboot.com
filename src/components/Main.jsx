@@ -39,22 +39,22 @@ const Main = () => {
             zIndex: 1,
           }}
         >
-          <IconButton href="https://www.facebook.com/fuboot" target="_blank">
+          <IconButton href="" target="_blank">
             <FaFacebookF
               style={{ color: "#fff", width: "18px", height: "18px" }}
             />
           </IconButton>
-          <IconButton href="https://www.instagram.com/fuboot" target="_blank">
+          <IconButton href="" target="_blank">
             <FaInstagram
               style={{ color: "#fff", width: "18px", height: "18px" }}
             />
           </IconButton>
-          <IconButton href="https://www.twitter.com/fuboot" target="_blank">
+          <IconButton href="" target="_blank">
             <FaTwitter
               style={{ color: "#fff", width: "18px", height: "18px" }}
             />
           </IconButton>
-          <IconButton href="https://www.linkedin.com/fuboot" target="_blank">
+          <IconButton href="" target="_blank">
             <FaLinkedinIn
               style={{ color: "#fff", width: "18px", height: "18px" }}
             />
@@ -106,12 +106,12 @@ const Main = () => {
               gap={2}
             >
               <Button
-                href="https://play.google.com/store/fuboot"
+                href=""
                 target="_blank"
               >
                 <img src="/android.svg" alt="" />
               </Button>
-              <Button href="https://www.apple.com/fuboot" target="_blank">
+              <Button href="" target="_blank">
                 <img src="/apple.svg" alt="" />
               </Button>
             </Stack>
